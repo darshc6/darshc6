@@ -1,8 +1,5 @@
-- 👋 Hi, I’m @darshc6
-- 👀 I’m interested in Swift and App Dev
-- 🌱 I’m currently learning Swift UI and React Native
-- 💞️ I’m looking to collaborate on app ideas 
-- 📫 How to reach me nxteon@gmail.com
+hello, not sure why you're here, but anyways, I'm into iOS and Web dev, however, don't really use this github for much...
+if you need to reach me for any reason please use nxteon@gmail.com
 
 <!---
 darshc6/darshc6 is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
